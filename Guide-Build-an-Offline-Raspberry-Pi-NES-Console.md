@@ -131,7 +131,7 @@ Use a:
 
 2GB or 4GB RAM is sufficient for an NES-only emulator.
 
-![Raspberry Pi 4 Model B](https://commons.wikimedia.org/wiki/File:Raspberry_Pi_4_Model_B_-_Top.jpg)
+<img src="https://commons.wikimedia.org/wiki/File:Raspberry_Pi_4_Model_B_-_Top.jpg">
 
 *Image: Raspberry Pi 4 Model B. See the attribution section at the end of this guide.*
 
